@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+
+# Data files — too large for GitHub
+*.csv
+rotten_tomatoes_movie_reviews.csv
+rotten_tomatoes_cleaned.csv
+train_*.csv
+test_*.csv
+rt_predictions*.csv
+rt_wrong_predictions*.csv
+IMDB Dataset.csv
+
+# Model files
+*.bin
+*.safetensors
+*.pt
+*.pth
+model_cache/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
